@@ -1,7 +1,7 @@
 // Auto-generated activity data for GitHub and LeetCode
 // Updated daily via GitHub Actions (.github/workflows/update-activity.yml)
 window.ACTIVITY_DATA = {
-  "updatedAt": "2026-12-30T05:51:40.804Z",
+  "updatedAt": "2026-12-31T05:53:10.880Z",
   "leetcode": {
     "username": "vyndyn",
     "totalSolved": 241,
@@ -154,7 +154,7 @@ window.ACTIVITY_DATA = {
   },
   "github": {
     "username": "vyndinh",
-    "totalContributions": 7453,
+    "totalContributions": 7508,
     "contributionDays": {
       "2025-12-28": 0,
       "2025-12-29": 0,
@@ -523,7 +523,8 @@ window.ACTIVITY_DATA = {
       "2026-12-27": 14,
       "2026-12-28": 41,
       "2026-12-29": 93,
-      "2026-12-30": 48
+      "2026-12-30": 74,
+      "2026-12-31": 29
     }
   }
 };
